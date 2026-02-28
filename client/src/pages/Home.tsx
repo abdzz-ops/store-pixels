@@ -1,7 +1,6 @@
 import { motion } from "framer-motion";
 import { Link } from "wouter";
-// Added missing icons: ShoppingCart, MessageSquare, Palette
-import { ArrowRight, Star, Shield, Zap, ShoppingCart, MessageSquare, Palette } from "lucide-react";
+import { ArrowRight, Star, Shield, Zap, Sparkles } from "lucide-react";
 import { useProducts } from "@/hooks/use-products";
 import { ProductCard } from "@/components/ProductCard";
 
@@ -24,7 +23,7 @@ export default function Home() {
             EXPERIENCE WITH <br/>
             <span className="bg-primary text-black px-4 inline-block mt-2">PIXEL STUDIO</span>
           </h1>
-
+          
           <p className="text-lg text-muted-foreground mb-12 max-w-2xl mx-auto font-medium">
             At Pixel Studio, we understand how important customer satisfaction is. 
             That's why we are committed to delivering top-quality goods. 
@@ -41,7 +40,7 @@ export default function Home() {
               className="w-full bg-transparent border border-white/10 py-6 pl-14 pr-6 text-xl focus:outline-none focus:border-primary transition-colors"
             />
           </div>
-
+          
           <div className="flex flex-wrap items-center justify-center gap-4">
             <Link href="/products" className="px-10 py-4 bg-primary text-white font-black text-xl flex items-center gap-3 hover:bg-accent transition-colors uppercase italic">
               OUR PRODUCTS <ShoppingCart className="w-6 h-6" />
@@ -82,12 +81,11 @@ export default function Home() {
 
       {/* Featured Products */}
       <section className="py-20 border-t border-white/5">
-        <div className="flex flex-col sm:flex-row justify-between items-end mb-16 gap-6">
-          <div className="text-left">
-            <p className="text-primary font-bold tracking-widest text-sm mb-4 uppercase">New Products in Stock!</p>
-            <h2 className="text-5xl font-display font-black uppercase mb-4 italic">OUR FEATURED PRODUCTS</h2>
-            <p className="text-muted-foreground text-lg">Explore our exclusive products and find the perfect fit for you!</p>
-          </div>
+        <div className="text-center mb-16">
+          <p className="text-primary font-bold tracking-widest text-sm mb-4 uppercase">New Products in Stock!</p>
+          <h2 className="text-5xl font-display font-black uppercase mb-4 italic">OUR FEATURED PRODUCTS</h2>
+          <p className="text-muted-foreground text-lg">Explore our exclusive products and find the perfect fit for you!</p>
+        </div>
           <Link href="/products" className="hidden sm:flex items-center gap-2 font-bold text-primary hover:text-accent transition-colors">
             View All <ArrowRight className="w-4 h-4" />
           </Link>
@@ -106,7 +104,7 @@ export default function Home() {
             ))}
           </div>
         )}
-
+        
         <div className="mt-10 text-center sm:hidden">
           <Link href="/products" className="inline-flex items-center gap-2 font-bold text-primary px-6 py-3 rounded-xl bg-primary/10">
             View All Products <ArrowRight className="w-4 h-4" />
